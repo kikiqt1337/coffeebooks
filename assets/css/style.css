@@ -1,0 +1,242 @@
+:root{
+    --background-color: #f5f5f0;
+    --card-color: #ffffff;
+    --main-text: #333333;
+    --sub-text: #666666;
+    --border: #e0e0e0;
+    --stock-color:#4caf50;
+    --issue-color:#6D4C41;
+    --overdue-color:#f44336;
+    --delete-color:#ff1919;
+    --white-text:#ffffff;
+}
+
+
+/* обнуление стилей*/
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Prevent font size inflation */
+html {
+  -moz-text-size-adjust: none;
+  -webkit-text-size-adjust: none;
+  text-size-adjust: none;
+}
+
+/* Remove default margin in favour of better control in authored CSS */
+body, h1, h2, h3, h4, p,
+figure, blockquote, dl, dd {
+  margin: 0;
+}
+
+/* Remove list styles on ul, ol elements with a list role, which suggests default styling will be removed */
+ul[role='list'],
+ol[role='list'] {
+  list-style: none;
+}
+
+/* Set core body defaults */
+body {
+  min-height: 100vh;
+  line-height: 1.5;
+}
+
+/* Set shorter line heights on headings and interactive elements */
+h1, h2, h3, h4,
+button, input, label {
+  line-height: 1.1;
+}
+
+/* Balance text wrapping on headings */
+h1, h2,
+h3, h4 {
+  text-wrap: balance;
+}
+
+/* A elements that don't have a class get default styles */
+a:not([class]) {
+  text-decoration-skip-ink: auto;
+  color: currentColor;
+}
+
+/* Make images easier to work with */
+img,
+picture {
+  max-width: 100%;
+  display: block;
+}
+
+/* Inherit fonts for inputs and buttons */
+input, button,
+textarea, select {
+  font: inherit;
+}
+
+/* Make sure textarea without a rows attribute are not tiny */
+textarea:not([rows]) {
+  min-height: 10em;
+}
+
+/* Anything that has been anchored to should have extra scroll margin */
+:target {
+  scroll-margin-block: 5ex;
+}
+
+
+/* основные стили*/
+body{ 
+    background-color: var(--background-color);
+}
+.header {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding-top: 10px;
+}
+.name_of_company {
+    color: var(--main-text);
+    font-size: 60px;
+    margin: 0 auto; 
+}
+
+.index_link{
+  text-decoration: none;
+}
+
+.main {
+    max-width: 1440px;
+    margin: 0 auto;
+}
+
+
+
+/*форма добавления книги*/
+.form_title{      
+    font-size: 50px;
+    margin-bottom: 30px;
+    color: var(--main-text);
+}
+.form_container {
+    height: 400px;
+    display: flex;
+    align-items: center;
+}
+
+.add__form-item {
+    margin-bottom: 10px;
+    width: 400px;
+}
+.form__input {
+    width: 400px;
+    font-size: 20px;
+}
+
+.new_btn_container {
+    margin-top: 20px;
+}
+.new_btn {
+    width: 180px;
+    height: 45px;
+    font-size: 20px;
+    background-color: var(--stock-color);
+    color: var(--white-text);
+    border: var(--border);
+}
+
+
+
+
+/*каталог книг*/
+.catalog_title{
+  font-size: 50px;
+  color: var(--main-text);
+}
+.book__item{ 
+  display: flex;
+  padding: 10px;
+  gap: 10px;
+  border: var(--border);
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+.book__item-name {
+  font-size: 25px;
+  width: 300px;
+  white-space: nowrap;   
+  overflow: hidden;       
+  text-overflow: ellipsis; 
+}
+.book__item-author {
+  font-size: 25px;
+  width: 300px;
+}
+.book__item-year {
+  font-size: 25px;
+  
+}
+.book__item-fuction {
+  width: 300px;
+  display: flex;
+  justify-content: space-between;
+}
+.overdue_book {
+  font-size: 20px;
+  color: var(--overdue-color);
+  font-weight: 700;
+}
+.available_book {
+  font-size: 20px;
+  color: var(--stock-color);
+  font-weight: 700;
+}
+.issued_book {
+  font-size: 20px;
+  color: var(--issue-color);
+  font-weight: 700;
+}
+
+
+
+.issue_link {
+  display: block;
+  padding: 10px;
+  border: var(--border);
+  background-color: var(--issue-color);
+  color:var(--white-text);
+  height: 45px;
+  line-height:25px;
+  text-decoration: none;
+}
+.return-btn {
+  height: 45px;
+  line-height:25px;
+  padding: 10px;
+  border: var(--border);
+  color:var(--white-text);
+  background-color: var(--stock-color);
+}
+.delete-btn {
+  height: 45px;
+  line-height:25px;
+  padding: 10px;
+  border: var(--border);
+  color:var(--white-text);
+  background-color: var(--delete-color);
+}
+
+
+
+/*Выдача книги*/
+
+.form-item{
+  margin-bottom: 10px;
+}
+.issue-btn{
+  background-color: var(--stock-color);
+  color: var(--white-text);
+  border: var(--border);
+  width: 150px;
+  height: 40px;
+  }
